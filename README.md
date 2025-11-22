@@ -3,10 +3,7 @@
 **Complete Business Intelligence & Automation System for Etsy Sellers**
 
 Version: 1.0  
-Price: $77-97  
 Build Time: 8-12 hours  
-Market: Etsy sellers who want automated order tracking and business analytics
-
 ---
 
 ## TABLE OF CONTENTS
